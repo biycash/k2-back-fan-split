@@ -1,8 +1,15 @@
-# K2 arka fan ayrımı: filtrelenmesi gereken hava gerçekten filtreden geçsin
+# K2 Pro arka fan ayrımı: filtrelenmesi gereken hava gerçekten filtreden geçsin
 
 [English](README.md) · **Türkçe**
 
-Creality K2'nin **arkasında iki egzoz fanı** var: biri havayı **filtreden** geçirerek, diğeri **doğrudan** dışarı atıyor.
+> ⚠️ **Hangi yazıcılar?** Sorun yalnızca bir **Creality K2 Pro** üzerinde bulundu, çözüm de onun için yapıldı ve
+> onda test edildi. **K2** ve **K2 Plus**'ta da aynı sorunun olması çok muhtemel, ama **bunu doğrulayamadık**.
+> Çözümün onlarda da çalışacağını umuyoruz, ama **deneme şansımız olmadı**.
+> Kurulum aracı önce yazıcının ayarlarını kontrol ediyor; farklıysa hiçbir şey değiştirmeden duruyor. K2 ya da K2 Plus'ta
+> denerseniz, çalışsın çalışmasın sonucu lütfen bir [issue](https://github.com/biycash/k2-back-fan-split/issues) ile
+> bildirin.
+
+Creality K2 Pro'nun **arkasında iki egzoz fanı** var: biri havayı **filtreden** geçirerek, diğeri **doğrudan** dışarı atıyor.
 Stok yazılımda ikisi **tek bir yazılım kanalına** bağlı, yani hep birlikte çalışıyorlar. Back fan her döndüğünde
 hazne havasının (ABS/ASA dumanı dahil) bir kısmı **filtreden geçmeden** odaya çıkıyor.
 
@@ -15,9 +22,8 @@ Bu küçük Klipper eklentisi iki fanı ayırıyor:
 
 Seçim her baskı başında ve devam ettirmede otomatik yapılır. Yazıcıda başka bir şey yapmanız gerekmez.
 
-> **K2 Pro** üzerinde test edildi (Aralık 2026 firmware). Diğer K2 modellerinde de yapı muhtemelen aynı. Kurulum aracı
-> önce yazıcının ayarlarını kontrol ediyor; farklıysa hiçbir şey değiştirmiyor. Her durumda bir kere pin testi yapın
-> (aşağıda).
+> **K2 Pro** üzerinde test edildi (Aralık 2026 firmware). K2 ve K2 Plus'ta test edilmedi (en üstteki nota bakın).
+> Her durumda bir kere pin testi yapın (aşağıda).
 
 ---
 

@@ -1,8 +1,15 @@
-# K2 back fan split: filtered exhaust really goes through the filter
+# K2 Pro back fan split: filtered exhaust really goes through the filter
 
 **English** · [Türkçe](README.tr.md)
 
-The Creality K2 has **two exhaust fans at the back**: one blows through the **filter**, the other goes **straight out**.
+> ⚠️ **Which printers?** This was found, built and tested on a **Creality K2 Pro** only.
+> The **K2** and the **K2 Plus** very likely have the same problem, but **we could not confirm it**.
+> We hope the solution works on them too, but **we had no chance to test it there**.
+> The installer checks the printer config first and stops without changing anything if it is different. If you try it on a
+> K2 or K2 Plus, please tell us the result in an [issue](https://github.com/biycash/k2-back-fan-split/issues),
+> whether it worked or not.
+
+The Creality K2 Pro has **two exhaust fans at the back**: one blows through the **filter**, the other goes **straight out**.
 In the stock firmware both are wired to **one software channel**, so they always run together. Whenever the
 back fan runs, part of the chamber air (ABS/ASA fumes included) leaves the printer **without passing through the filter**.
 
@@ -15,8 +22,8 @@ This small Klipper add-on splits the two fans:
 
 The choice is automatic at every print start and resume. You do nothing else on the printer.
 
-> Tested on a **K2 Pro** (firmware of December 2026). Other K2 models probably have the same layout. The installer
-> checks the printer config first and changes nothing if it differs. Run the pin test (below) once in any case.
+> Tested on a **K2 Pro** (firmware of December 2026). Not tested on the K2 or the K2 Plus (see the note at the top).
+> Run the pin test (below) once in any case.
 
 ---
 

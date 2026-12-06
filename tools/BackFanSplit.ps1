@@ -1,4 +1,4 @@
-# BackFanSplit.ps1 - install / check / remove back_fan_split on a Creality K2 (Klipper extras module)
+# BackFanSplit.ps1 - install / check / remove back_fan_split on a Creality K2 Pro (Klipper extras module; K2 / K2 Plus not tested)
 # Start it with Install-BackFanSplit.cmd, Check-BackFanSplit.cmd or Uninstall-BackFanSplit.cmd.
 #   -PrinterIp 192.168.x.x   skip the IP question
 #   -UnfilteredPin PB1|PB3   the pin of the UNFILTERED rear fan (default PB3, checked on a K2 Pro)
@@ -25,7 +25,7 @@ function Say($tr, $en, $color = 'Gray') { Write-Host $tr -ForegroundColor $color
 function Fail($tr, $en) { throw "$tr`n   $en" }
 function Ask-YesNo($tr, $en) { $a = Read-Host "$tr / $en (E/H, Y/N)"; return ($a -match '^(e|E|y|Y)') }
 
-Say '=== K2 back fan split: filtreli / filtresiz arka fan ===' '=== K2 back fan split: filtered / unfiltered rear fan ===' 'Cyan'
+Say '=== K2 Pro back fan split: filtreli / filtresiz arka fan ===' '=== K2 Pro back fan split: filtered / unfiltered rear fan ===' 'Cyan'
 
 # --- Posh-SSH ------------------------------------------------------------------------------------
 if (-not (Get-Module -ListAvailable Posh-SSH)) {
