@@ -188,6 +188,11 @@ python3 /tmp/bfst/back_fan_split_test.py     # last line: RESULT PASS
 rm -rf /tmp/bfst
 ```
 
+## Contact
+
+Questions, results from a K2 / K2 Plus, or problems: open an [issue](https://github.com/biycash/k2-back-fan-split/issues)
+or write to **akyay.enes@gmail.com**.
+
 ## Disclaimer
 
 This is a community project. It is not made or supported by Creality. You change your printer's firmware

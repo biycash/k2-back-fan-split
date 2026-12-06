@@ -191,6 +191,11 @@ python3 /tmp/bfst/back_fan_split_test.py     # son satır: RESULT PASS
 rm -rf /tmp/bfst
 ```
 
+## İletişim
+
+Sorular, K2 / K2 Plus'ta deneme sonuçları ya da sorunlar için bir [issue](https://github.com/biycash/k2-back-fan-split/issues)
+açın veya **akyay.enes@gmail.com** adresine yazın.
+
 ## Sorumluluk reddi
 
 Bu bir topluluk projesidir. Creality tarafından yapılmamıştır ve desteklenmez. Yazıcınızın firmware ayarlarını
